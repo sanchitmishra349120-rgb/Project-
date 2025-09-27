@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>AI Exam Paper Generator</title>
+                <link rel="stylesheet" href="style.css">
+                </head>
+                <body>
+                    <div class="container">
+                            <h1>AI Exam Paper Generator</h1>
+
+                                    <!-- Student Info -->
+                                            <div class="info">
+                                                        <input type="text" id="rollno" placeholder="Enter Roll Number">
+                                                                    <input type="text" id="collegename" placeholder="Enter College Name">
+                                                                                <input type="date" id="date">
+                                                                                        </div>
+
+                                                                                                <!-- Subject Selection -->
+                                                                                                        <div class="subjects">
+                                                                                                                    <label>Select Subject:</label>
+                                                                                                                                <select id="subject">
+                                                                                                                                                <option value="Maths">Maths</option>
+                                                                                                                                                                <option value="DSTL">DSTL</option>
+                                                                                                                                                                                <option value="Physics">Physics</option>
+                                                                                                                                                                                                <option value="Chemistry">Chemistry</option>
+                                                                                                                                                                                                                <option value="English">English</option>
+                                                                                                                                                                                                                            </select>
+                                                                                                                                                                                                                                    </div>
+
+                                                                                                                                                                                                                                            <button id="generate">Generate Test</button>
+
+                                                                                                                                                                                                                                                    <div id="test-paper" class="test-paper"></div>
+                                                                                                                                                                                                                                                        </div>
+
+                                                                                                                                                                                                                                                            <script src="script.js"></script>
+                                                                                                                                                                                                                                                            </body>
+                                                                                                                                                                                                                                                            </html>
